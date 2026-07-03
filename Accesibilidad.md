@@ -534,6 +534,7 @@ p28059292, p28038124
 * p28067896: planta única a nivel del suelo
 * p28077841: planta única con rampas
 * p28077890: sin aula materia, moverían la mesa del profesor y listo
+* p28044847: compuesto por 5 centros pequeños rurales. 2 de ellos accesibles, 1 accesible cuando arreglen el asensor, los otros 2 no accesibles.
 * p28024125: rampas y ascensor
 * p28006317: varias plantas con ascensor estrecho
 * p28066375: planta baja única sin baño adaptados
@@ -1120,7 +1121,6 @@ Centros que no se han podido categorizar por falta de información:
 * 28070721 CEIP BEETHOVEN (Torrejón de Ardoz)
 * 28069741 CEIP BENITO PEREZ GALDOS (Arganda del Rey)
 * 28029937 CEIP BUENOS AIRES (Pinto)
-* 28044847 CEIP C.R.A. SIERRA OESTE ZARZALEJO (Zarzalejo)
 * 28050409 CEIP CARLOS RUIZ (Rozas de Puerto Real)
 * 28033655 CEIP CASTILLA (Alcobendas)
 * 28031415 CEIP CELSO EMILIO FERREIRO (Móstoles)
