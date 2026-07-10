@@ -39,13 +39,14 @@ Una vez dicho esto, se lista la información de primera mano (dada por docentes,
 
 En aquellos casos en el que la respuesta a la cuestión de la accesibilidad entro en detalles (más allá de un simple *si* o *no* o *depende*), se adjunta un resumen de la información aportada.
 
-* +28030939, +28022891, +28037892, +28038331, +28038689, +28038631, +28028076,  +28005911, +28024253, +28010357, +28034064, +28010394, +28040660, +28057192, +28046479, +28065531, +28042954, +28074918, +28038872, +28700325, +28701342, +28073926, +28045037, +28043600, +28043594, +28069212, +28042656, +28070962, +28042644, +28062333, +28067537, +28046297, +28060385, +28077491, +28700428, +28077211, +28018496, +28022724, +28020892, +28700994, +28035330,+28078572, +28058202, +28065292, +28072508, +28025506, +28060221, +28069340, +28067550, +28068104, +28064305, +28063957, +28068347, +28077877, +28080980, +28057684, +28037028, +28070263, +28040611, +28044011, +28041603, +28023194, +28050550, +28058585, +28044926, +28069169
+* +28030939, +28022891, +28037892, +28038331, +28038689, +28038631, +28028076,  +28005911, +28024253, +28010357, +28034064, +28040660, +28057192, +28046479, +28065531, +28042954, +28074918, +28038872, +28700325, +28701342, +28073926, +28045037, +28043600, +28043594, +28069212, +28042656, +28070962, +28042644, +28062333, +28067537, +28046297, +28060385, +28077491, +28700428, +28077211, +28018496, +28022724, +28020892, +28700994, +28035330,+28078572, +28058202, +28065292, +28072508, +28025506, +28060221, +28069340, +28067550, +28068104, +28064305, +28063957, +28068347, +28077877, +28080980, +28057684, +28037028, +28070263, +28040611, +28044011, +28041603, +28023194, +28050550, +28058585, +28044926, +28069169
 * p28030903, p28023741, p28005179, p28025491, p28023674, p28028830, p28001873, p28028374, p28021291, p28039335, p28068062, p28056102, p28046315, p28021367, p28038823, p28701147, p28042243, p28021045, p28044318, 
 p28059292, p28038124
-* -28035573, -28037673, -28076575, -28056291, -28038380, -28035691, -28035603, -28037636, -28038392, -28036991, -28037065, -28039013, -28038422, -28024460, -28005945, -28003501, -28003894, -28011040, -28029652, -28028337, -28031521, -28028532, -28024061, -28028155, -28020739, -28031041, -28002415, -28025841, -28005881, -28031026, -28025178, -28010977, -28025130, -28003845, -28006214, -28021331, -28022864, -28005039, -28001149, -28010990, -28018344, -28023029, -28004965, -28028738, -28028222, -28005349, -28013899, -28025233, -28019312, -28031142, -28005994, -28023807, -28010849, -28030241, -28020533, -28001848, -28025971, -28031211, -28000066, -28001824, -28018401, -28005601, -28023637, -28032584, -28032420, -28024794, -28024502, -28021252, -28035378, -28033990, -28025521, -28037016, -28039700, -28045633, -28045268, -28063829, -28045323, -28049390, -28042671, -28044781, -28044321, -28047630, -28056096, -28042802, -28044902, -28042875, -28700982, -28049432, -28048661, -28049444, -28033898, -28030228, -28035408, -28033825, -28045153, -28033813, -28003304, -28056412, -28006391, -28006411, -28057404, -28043910, -28033643, -28023297, -28006184, -28033953, -28032471, -28039037, -28080232, -28021434, -28073884, -28060351, -28056023, -28049389, -28048609, -28063003, -28045621, -28025026, -28037934, -28046947, -28057465, -28067872, -28700714, -28037661, -28039967, -28038291, -28064411
+* -28035573, -28037673, -28076575, -28056291, -28038380, -28035691, -28035603, -28037636, -28038392, -28036991, -28037065, -28039013, -28038422, -28024460, -28005945, -28003501, -28003894, -28011040, -28029652, -28028337, -28031521, -28028532, -28024061, -28028155, -28020739, -28031041, -28002415, -28025841, -28031026, -28025178, -28010977, -28025130, -28003845, -28006214, -28021331, -28022864, -28005039, -28001149, -28010990, -28018344, -28023029, -28004965, -28028738, -28028222, -28005349, -28013899, -28025233, -28019312, -28031142, -28005994, -28023807, -28010849, -28030241, -28020533, -28001848, -28025971, -28031211, -28000066, -28001824, -28018401, -28005601, -28023637, -28032584, -28032420, -28024794, -28024502, -28021252, -28035378, -28033990, -28025521, -28037016, -28039700, -28045633, -28045268, -28063829, -28045323, -28049390, -28042671, -28044781, -28044321, -28047630, -28056096, -28042802, -28044902, -28042875, -28700982, -28049432, -28048661, -28049444, -28033898, -28030228, -28035408, -28033825, -28045153, -28033813, -28003304, -28056412, -28006391, -28006411, -28057404, -28043910, -28033643, -28023297, -28006184, -28033953, -28032471, -28039037, -28080232, -28021434, -28073884, -28060351, -28056023, -28049389, -28048609, -28063003, -28045621, -28025026, -28037934, -28046947, -28057465, -28067872, -28700714, -28037661, -28039967, -28038291, -28064411
 * Dice ser accesible por ser motórico pero no da más detalles: +28041512, +28021148, +28039876, +28037171, +28064381, +28046558, +28030381, +28001629, +28022943, +28025981, +28032481, +28038288, +28041433, +28046364, +28058603, +28063805, +28045475, +28044768, +28079436, +28044720, +28002166, +28029913, +28058551, +28040830, +28043387
 * Dice ser accesible por estar en hospital pero no da más detalles: +28078857, +28038550, +28075820
 * Dice ser accesible por ser de educación especial pero no da más detalles: +28021151, +28021173
+* +28010394: rampas, ascensor y baño adaptado. Comedor, gimnasio y patio accesible
 * +28073011: motórico con ascensor, rampas y salida de emergencia adaptada
 * +28001371: motórico con ascensor
 * +28074244: antiguo pero con rampa, ascensor y baño adaptado
@@ -424,6 +425,11 @@ p28059292, p28038124
 * p28067203: acceso sin escaleras por la puerta de carruajes, rampa del recinto al edificio. Hay ascensor.
 * p28043016: Edificio original adaptado, ampliaciones no.
 * p28064056: rampas y ascensor
+* p28010761: rampa de acceso (pero no en la entrada principal), ascensor que no cumple medidads. Comedor accesible (pero no desde el patio), patio accesible, gimnasio no accesible.
+* p28006408: rampa de acceso y ascensor. Gimnansio y patio accesibles.
+* p28005830: rampas pero no hay ascensor. Comedor, gimnasio y patio accesible
+* p28010722: rampas y ascensor. Comedor, gimnasio y patio accesible
+* p28006275: sin rampas pero con ascensor. Comedor y patio accesible. Gimnansio no accesible
 * p28047538: acceso y rampas accesibles. Baños y vestuarios no adaptados.
 * p28062369: Rampa de acceso y ascensor, baños no adaptados.
 * p28044941: Elevador y ascensor estrecho con botones altos. Baño accesible en planta 0 y 3. No hay rampas y la salida de emergencia tiene escaleras.
@@ -660,7 +666,7 @@ p28059292, p28038124
 * -28005431: Ascensor pequeño (dudas de que quepa una silla de las de motor). Entrada al edificio no adaptada. Edificio histórico de 4 plantas con las restricciones de patrimonio para la realización de obras y modificaciones.
 * -28024290: 3 plantas sin ascensor. Planta baja con rampa desde el exterior
 * -28003286: 3 edificios sin ascensor. La 1º y 2º planta del edificio principal tiene aulas de Primaria, la planta baja tiene la biblioteca, comedor y dirección. En los otros edificios esta Infantil del 2º ciclo (1º planta) y Infantil de 1º ciclo (planta baja). Hay rampa de emergencias para entrar a los edificios
-* -28010850: 4 plantas en edificio antiguo. Muchas escaleras. Un solo ascensor que se avería frecuentemente y no llega a la última planta. Hay escaleras para en las entradas al edificio
+* -28010850: 4 plantas en edificio antiguo. Muchas escaleras. Un solo ascensor que se avería frecuentemente y no llega a la última planta. Hay escaleras en las entradas al edificio. Comedor y patio accesibles, gimnasio no.
 * -28024848: Ascensor fuera de funcionamiento.
 * -28025944: 5 edificios con rampa de acceso. No hay ascensor y la mayoría de las aulas están en 2º planta
 * -28005891: No hay ascensor. La planta baja tiene escaleras entre pasillos.
@@ -684,6 +690,7 @@ p28059292, p28038124
 * -28025956: 3 platas sin ascensor. Las clases están en las plantas superiores. No hay baños adaptados.
 * -28003857: Varios edificios con rampa de acceso desde el exterior. Edificio de primaria y edificio de Infantil es de varias plantas sin ascensor.
 * -28031351: 3 plantas sin ascensor. En la planta baja solo esta conserjería, los despachos del equipo directivo, las 2 aulas de 3 años, el aula de música, la biblioteca, la cocina y el comedor.
+* -28005881: ascensor pero no hay rampa de acceso. Comedor accesible (pero no desde el patio), gimnasio y patio no accesible.
 * -28026043: Solo accesible la sala de profesores, y 6 aulas. El resto (sala de profesores, comedor y demás aulas) están tras escaleras.
 * -28033801: ni ascensor ni baños adaptados, solo el pabellón de talleres y gimnasio tiene acceso adaptado, los de aulas no
 * -28037569: 3 plantas sin ascensor ni rampas internas ni baños adaptados. Solo accesible la planta baja con rampa desde la calle. Puertas estrechas.
