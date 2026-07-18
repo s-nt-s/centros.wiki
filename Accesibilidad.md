@@ -285,6 +285,7 @@ p28059292, p28038124
 * p28010576: 3 plantas con un ascensor que no llega a la 3º, donde solo esta el aula de música. Baño adaptado en la planta baja, donde están las aulas de 3 años. Ascensor lento, y usar las rampas requiere dar rodeos.
 * p28029238: 2 edificios. El de infantil, 1º y 2º ciclo de EP esta adaptado y tine ascensor. El de 5º y 6º de EP no lo esta.
 * p28010783: Rampa de acceso al edificio. Hay ascensor en el interior pero no baja al sótano. Hay escalones en la entrada y salida al edificio hacia el patio trasero. Hay puertas RF que cuando están cerradas, aunque son antipánico, podrían no ser abiertas desde una silla de ruedas
+* p28063945: rampa de acceso y ascensor
 * p28018472: Hay rampas, ascensor y baño adaptado. Pero hay departamentos en zonas que no cuentan con ascensor.
 * p28022876: 2 edificios, construidos en cuesta. Hay rampas y monta cargas. Los traslados entre edificios dependen de la especialidad.
 * p28041524: ascensor exterior para salvar escalones de la entrada, una vez ahí hay un ascensor interno que va desde el sótano a la 4º planta. Hay una 5º planta (con un aula) que solo se accede por escaleras. Hay un baño adaptado en la 3º planta. Al contar con puertas acústicas, hay un pequeño resalte en el suelo en el acceso a cada aula (correspondiente al marco de la puerta).
@@ -1114,6 +1115,7 @@ p28059292, p28038124
 * -28039864: sin ascensor y con insuficientes rampas
 * -28020545: 4 pisos sin ascensor y edificio anexo sin rampa de acceso
 * p28037752: 3 edificios. El de Infantil y el de Equipo de apoyo tienen rampa de acceso y son de planta baja única pero no tienen baños adaptados. El de Primaria tiene 3 plantas y no tiene ascensor ni baños adaptados, en su planta baja solo están despachos, sala de profesores y comedor.
+* p28000467: Varios edificios, la accesibilidad depende de la enseñanza impartida
 * p28002038: En la parte de Secundaria hay 3 plantas con ascensor y un baño adaptado. Tienen alumnado con discapacidad motórica y se les suele poner sus aulas en la primera planta.
 * -28031531: 1 edificio sin ascensor ni baños adaptados. En la planta baja esta infantil, en 1º piso están las aulas de 1º, 2º y 3º, y en la 2º planta está 4º, 5º y 6º y el equipo de apoyo.
 * -28025208: Centro extenso con carios pabellones. 1 tiene aprobada la construcción de un ascensor. El terreno tiene desniveles y esta en proceso de mejora.
