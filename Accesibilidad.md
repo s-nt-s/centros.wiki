@@ -632,6 +632,7 @@ p28059292, p28038124
 * -28019567: 4 plantas sin ascensor
 * -28025634: Edificio son ascensor. Hay una plataforma elevadora apero es antigua y se estropea periódicamente. Solo es accesible la entrada desde el exterior
 * p28020934: 2 edificios unidos por conexiones en cada planta. La planta baja del edificio claustro, 1º planta completa y 2º de claustro, son accesibles desde la puerta principal y tiene ascensor. La puerta principal tiene una rampa que salva unos 15 cm de desnivel. La planta baja del edificio Jareño es accesible desde una puerta secundaria, con una rampa igual que la anterior. Tiene acceso a un aula de tecnología con un peldaño en el umbral de 20 cm; el acceso al salón de actos (salvo el escenario) y otra aula de tecnología es llano. La 3º planta y la segunda de Jareño son inaccesibles
+* -28046996: rampa de acceso pero ni ascensor ni baños adaptados
 * -28003535: Centro de más de 55 años lleno de escaleras
 * -28005490: Solo accesible las plantas bajas, estando la mayoría de las aulas y espacios docentes en las plantas superiores
 * -28010953: Varios edificios de varias plantas sin ascensor ni rampas
@@ -1210,7 +1211,6 @@ Centros que no se han podido categorizar por falta de información:
 * 28047435 EEI GRIMM (Rivas-Vaciamadrid)
 * 28044197 EEI LA CAÑADA (Coslada)
 * 28044033 EEI LA COMBA (San Sebastián de los Reyes)
-* 28046996 EEI LA FORESTA (Tres Cantos)
 * 28043892 EEI LAS CIGÜEÑAS (Mejorada del Campo)
 * 28043831 EEI LOPE DE VEGA (Leganés)
 * 28044151 EEI LOS PINGÜINOS (Alcorcón)
