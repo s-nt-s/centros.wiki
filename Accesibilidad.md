@@ -636,6 +636,7 @@ p28059292, p28038124
 * -28005490: Solo accesible las plantas bajas, estando la mayoría de las aulas y espacios docentes en las plantas superiores
 * -28010953: Varios edificios de varias plantas sin ascensor ni rampas
 * -28000601: Varias planas tras escaleras, sin rampas ni ascensor
+* -28038197: Varios edificios de 2 plantas con rampa de acceso pero sin ascensores
 * -28028325: Varios edificios sin ascensor y sin rampas interiores (solo hay rampa en el acceso desde el exterior). Muchas aulas en las plantas superiores.
 * -28006101: 2 edificios, uno de ellos con ascensor. Pero el otro es el principal donde están la mayoría de aulas no tiene ascensor
 * -28002543: No hay ascensor para plantas superiores. Hay zonas con escalones en pabellón y patio
