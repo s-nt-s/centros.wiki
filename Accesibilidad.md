@@ -1168,7 +1168,6 @@ Centros que no se han podido categorizar por falta de información:
 * 28039177 CEIP RAMON CARANDE (Torrejón de Ardoz)
 * 28028271 CEIP RAMON Y CAJAL (Torrejón de Ardoz)
 * 28036140 CEIP ROSALIA DE CASTRO (Fuenlabrada)
-* 28038197 CEIP ROSALIA DE CASTRO (Getafe)
 * 28040866 CEIP ROSALIA DE CASTRO (Majadahonda)
 * 28025816 CEIP SAN ANDRES (Colmenar Viejo)
 * 28001770 CEIP SAN JUAN BAUTISTA (Arganda del Rey)
