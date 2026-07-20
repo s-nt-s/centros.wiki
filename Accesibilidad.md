@@ -226,6 +226,7 @@ p28059292, p28038124
 * +28041639: centro en dos plantas de un edificio municipal con rampa, baño adaptado y ascensor. Aulas pequeñas con hasta 25 alumnos.
 * +28037201: rampas, 1 ascensor y 3 baños adaptados. El patio no esta adaptado
 * +28006381: 2 plantas con ascensor, 2 baños adaptados (uno en secretaria y otro en orientación), rampa para acceder desde el patio pero no desde la puerta principal así que hay que entrar desde el patio
+* +28043651: rampa de acceso, ascensor y baño adaptado en planta baja
 * +28064081: 2 edificios con acceso adaptado y de planta baja única. El de infantil sin baño adaptado y el de primaria con baño adaptado. Acceso a canchas complicado. Hay parking de profesores que facilita el acceso al centro.
 * +28058718: rampa de acceso, ascensor antiguo que se estropea constantemente y baño adaptado
 * +28030113: acceso sin escaleras y baño adaptado, pero algunos accesos al salón de actos tienen escaleras.
@@ -1099,6 +1100,7 @@ p28059292, p28038124
 * -28030447: 2 plantas sin rampas ni ascensor
 * -28025181: 2 plantas sin ascensor ni rampas
 * -28029597: 3 plantas sin ascensor ni rampas
+* -28034076: edificio antiguo sin rampas, ni ascensor ni baño adaptado
 * -28025440: edificio antiguo
 * -28010618: edificio de 1904
 * -28005635: edificio de 1936
@@ -1166,7 +1168,6 @@ Centros que no se han podido categorizar por falta de información:
 * 28066107 CEIP MOZART (Alcalá de Henares)
 * 28001241 CEIP NUESTRA SEÑORA DE FATIMA (Aldea del Fresno)
 * 28002014 CEIP PICO DE LA MIEL (Cabrera, La)
-* 28034076 CEIP PINOCHO (Torrejón de Ardoz)
 * 28039177 CEIP RAMON CARANDE (Torrejón de Ardoz)
 * 28028271 CEIP RAMON Y CAJAL (Torrejón de Ardoz)
 * 28036140 CEIP ROSALIA DE CASTRO (Fuenlabrada)
