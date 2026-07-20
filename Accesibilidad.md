@@ -1101,6 +1101,7 @@ p28059292, p28038124
 * -28025181: 2 plantas sin ascensor ni rampas
 * -28029597: 3 plantas sin ascensor ni rampas
 * -28034076: edificio antiguo sin rampas, ni ascensor ni baño adaptado
+* -28041792: rampa de acceso pero sin ascensor ni baños adaptados
 * -28025440: edificio antiguo
 * -28010618: edificio de 1904
 * -28005635: edificio de 1936
@@ -1160,7 +1161,6 @@ Centros que no se han podido categorizar por falta de información:
 * 28041241 CEIP JULIAN BESTEIRO (Móstoles)
 * 28037594 CEIP JULIO CORTAZAR (Getafe)
 * 28040842 CEIP LORANCA (Fuenlabrada)
-* 28041792 CEIP LOS ALMENDROS (Rivas-Vaciamadrid)
 * 28063881 CEIP LOS LAGOS (Parla)
 * 28070986 CEIP MADRE TERESA DE CALCUTA (Parla)
 * 28038203 CEIP MANUEL NUÑEZ DE ARENAS (Getafe)
