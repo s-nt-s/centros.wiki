@@ -56,6 +56,7 @@ p28059292, p28038124
 * +28005571: rampa, ascensor y baño adaptado
 * +28050422: rampa, ascensor y baño adaptado
 * +28050392: rampa de acceso, ascensor y baños adaptados
+* +28041378: rampas, ascensor y un baño adaptado
 * +28050380: ya han tenido docentes con silla de ruedas
 * +28065711: ascensor, rampa y baños adaptados, rehabilitado en 2005
 * +28076320: construido en 2015
@@ -1235,7 +1236,6 @@ Centros que no se han podido categorizar por falta de información:
 * 28035317 IES JOSE LUIS SAMPEDRO (Tres Cantos)
 * 28039797 IES JULIO CARO BAROJA (Fuenlabrada)
 * 28083181 IES Nº 6 RIVAS-VACIAMADRID (Rivas-Vaciamadrid)
-* 28041378 IES PROFESOR MAXIMO TRUEBA (Boadilla del Monte)
 * 28039803 IES SALVADOR ALLENDE (Fuenlabrada)
 * 28040738 IES SAN NICASIO (Leganés)
 * 28026031 IES VICENTE ALEIXANDRE (Pinto)
