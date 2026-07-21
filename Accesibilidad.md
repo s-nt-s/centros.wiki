@@ -37,7 +37,7 @@ Una vez dicho esto, se lista la información de primera mano (dada por docentes,
 * `p28XXXXXX` significa que el centro con código `28XXXXXX` es parcialmente accesible
 * `-28XXXXXX` significa que el centro con código `28XXXXXX` es no accesible
 
-En aquellos casos en el que la respuesta a la cuestión de la accesibilidad entro en detalles (más allá de un simple *si* o *no* o *depende*), se adjunta un resumen de la información aportada.
+En aquellos casos en el que la respuesta a la cuestión de la accesibilidad entro en detalles (más allá de un simple *si*, *no* o *depende*), se adjunta un resumen de la información aportada.
 
 * +28030939, +28022891, +28037892, +28038331, +28038689, +28038631, +28028076,  +28005911, +28024253, +28010357, +28034064, +28040660, +28057192, +28046479, +28065531, +28042954, +28074918, +28038872, +28700325, +28701342, +28073926, +28045037, +28043600, +28043594, +28069212, +28042656, +28070962, +28042644, +28062333, +28067537, +28046297, +28060385, +28077491, +28700428, +28077211, +28018496, +28022724, +28020892, +28700994, +28035330,+28078572, +28058202, +28065292, +28072508, +28025506, +28060221, +28069340, +28067550, +28068104, +28064305, +28063957, +28068347, +28077877, +28080980, +28057684, +28037028, +28070263, +28040611, +28044011, +28041603, +28023194, +28050550, +28058585, +28044926, +28069169
 * p28030903, p28023741, p28005179, p28025491, p28023674, p28028830, p28001873, p28028374, p28021291, p28039335, p28068062, p28056102, p28046315, p28021367, p28038823, p28701147, p28042243, p28021045, p28044318, 
