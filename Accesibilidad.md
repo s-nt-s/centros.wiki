@@ -306,6 +306,7 @@ p28059292, p28038124
 * p28006135: ascensor, rampas que no cumplen normativa y pasillos no adaptados
 * p28079451: rampas de acceso y baño adaptado
 * p28025661: obras en proceso
+* p28041241: rampas de acceso y ascensor
 * p28059309: primera planta con ascensor
 * p28010606: rampas de acceso y ascensor, no hay baños adaptados
 * p28700751: no hay baños adaptados
@@ -1158,7 +1159,6 @@ Centros que no se han podido categorizar por falta de información:
 * 28037788 CEIP JORGE GUILLEN (Móstoles)
 * 28041640 CEIP JOSE BERGAMIN GUTIERREZ (Boadilla del Monte)
 * 28031464 CEIP JOSE MARIA DE PEREDA (Leganés)
-* 28041241 CEIP JULIAN BESTEIRO (Móstoles)
 * 28037594 CEIP JULIO CORTAZAR (Getafe)
 * 28040842 CEIP LORANCA (Fuenlabrada)
 * 28063881 CEIP LOS LAGOS (Parla)
