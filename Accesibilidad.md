@@ -75,9 +75,10 @@ p28059292, p28038124
 * +28042942: varias plantas con ascensor, rampa y baño adaptado, parking con rampa
 * +28042981: ascensores y rampas, han tenido alumnos en silla de ruedas
 * +28010461: ascensor, rampas y baño adaptado
-* +28042681: totalmente adaptado y con fisio
+* +28042681: totalmente adaptado y con físico
 * +28068207: edificio bastante nuevo accesible
 * +28701020: ascensor y baño adaptado
+* +28056059 entrada principal por escaleras pero se puede acceder desde el patio por rampa, en el cual tambien hay ascensor. En la planta baja hay baño adaptado.
 * +28068311: planta única con rampa de acceso
 * +28044008: rampas y baño adaptado
 * +28701299: en un centro de salud
