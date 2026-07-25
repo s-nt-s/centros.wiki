@@ -42,7 +42,7 @@ En aquellos casos en el que la respuesta a la cuestión de la accesibilidad entr
 * +28030939, +28022891, +28037892, +28038331, +28038689, +28038631, +28028076,  +28005911, +28024253, +28010357, +28034064, +28040660, +28057192, +28046479, +28065531, +28042954, +28074918, +28038872, +28700325, +28701342, +28073926, +28045037, +28043600, +28043594, +28069212, +28042656, +28070962, +28042644, +28062333, +28067537, +28046297, +28060385, +28077491, +28700428, +28077211, +28018496, +28022724, +28020892, +28700994, +28035330,+28078572, +28058202, +28065292, +28072508, +28025506, +28060221, +28069340, +28067550, +28068104, +28064305, +28063957, +28068347, +28077877, +28080980, +28057684, +28037028, +28070263, +28040611, +28044011, +28041603, +28023194, +28050550, +28058585, +28044926, +28069169
 * p28030903, p28023741, p28005179, p28025491, p28023674, p28028830, p28001873, p28028374, p28021291, p28039335, p28068062, p28056102, p28046315, p28021367, p28038823, p28701147, p28042243, p28021045, p28044318, 
 p28059292, p28038124
-* -28035573, -28037673, -28076575, -28056291, -28038380, -28035691, -28035603, -28037636, -28038392, -28036991, -28037065, -28039013, -28038422, -28024460, -28005945, -28003501, -28003894, -28011040, -28029652, -28028337, -28031521, -28028532, -28024061, -28028155, -28020739, -28031041, -28002415, -28025841, -28031026, -28025178, -28010977, -28025130, -28003845, -28006214, -28021331, -28022864, -28005039, -28001149, -28010990, -28018344, -28023029, -28004965, -28028738, -28028222, -28005349, -28013899, -28025233, -28019312, -28031142, -28005994, -28023807, -28010849, -28030241, -28020533, -28001848, -28025971, -28031211, -28000066, -28001824, -28018401, -28005601, -28023637, -28032584, -28032420, -28024794, -28024502, -28021252, -28035378, -28033990, -28025521, -28037016, -28039700, -28045633, -28045268, -28063829, -28045323, -28049390, -28042671, -28044781, -28044321, -28047630, -28056096, -28042802, -28044902, -28042875, -28700982, -28049432, -28048661, -28049444, -28033898, -28030228, -28035408, -28033825, -28045153, -28033813, -28003304, -28056412, -28006391, -28006411, -28057404, -28043910, -28033643, -28023297, -28006184, -28033953, -28032471, -28039037, -28080232, -28021434, -28073884, -28060351, -28056023, -28049389, -28048609, -28063003, -28045621, -28025026, -28037934, -28046947, -28057465, -28067872, -28700714, -28037661, -28039967, -28038291, -28064411
+* -28035573, -28037673, -28076575, -28056291, -28038380, -28035691, -28035603, -28037636, -28038392, -28036991, -28037065, -28039013, -28038422, -28024460, -28005945, -28003501, -28003894, -28011040, -28029652, -28028337, -28031521, -28028532, -28024061, -28028155, -28020739, -28031041, -28002415, -28025841, -28031026, -28025178, -28010977, -28025130, -28003845, -28006214, -28021331, -28022864, -28005039, -28001149, -28010990, -28018344, -28023029, -28004965, -28028738, -28028222, -28005349, -28013899, -28025233, -28019312, -28031142, -28005994, -28023807, -28010849, -28030241, -28020533, -28001848, -28031211, -28000066, -28001824, -28018401, -28005601, -28023637, -28032584, -28032420, -28024794, -28024502, -28021252, -28035378, -28033990, -28025521, -28037016, -28039700, -28045633, -28045268, -28063829, -28045323, -28049390, -28042671, -28044781, -28044321, -28047630, -28056096, -28042802, -28044902, -28042875, -28700982, -28049432, -28048661, -28049444, -28033898, -28030228, -28035408, -28033825, -28045153, -28033813, -28003304, -28056412, -28006391, -28006411, -28057404, -28043910, -28033643, -28023297, -28006184, -28033953, -28032471, -28039037, -28080232, -28021434, -28073884, -28060351, -28056023, -28049389, -28048609, -28063003, -28045621, -28025026, -28037934, -28046947, -28057465, -28067872, -28700714, -28037661, -28039967, -28038291, -28064411
 * Dice ser accesible por ser motórico pero no da más detalles: +28041512, +28021148, +28039876, +28037171, +28064381, +28046558, +28030381, +28001629, +28022943, +28025981, +28032481, +28038288, +28041433, +28046364, +28058603, +28063805, +28045475, +28044768, +28079436, +28044720, +28002166, +28029913, +28058551, +28040830, +28043387
 * Dice ser accesible por estar en hospital pero no da más detalles: +28078857, +28038550, +28075820
 * Dice ser accesible por ser de educación especial pero no da más detalles: +28021151, +28021173
@@ -242,7 +242,7 @@ p28059292, p28038124
 * +28018356: Ascensor y rampa a la entrada. Ya tuvieron una alumna con silla de ruedas y no hubo problemas
 * +28021422: Hay ascensor. Ya tuvieron una profesora con silla de ruedas y no hubo problemas
 * +28030204: Rampas de acceso. Aparcamiento adaptado. Baño adaptado en planta baja. Hay ascensor. Ya han tenido alumnado en silla de ruedas y no hubo problemas
-* +28010591: Varios edificios. Hay rampas para acceder al comedor y al edificio principal, el cual tiene ascensor. Los aseos adaptados están en el edificio del centro. Hay aseos en el patio.
+* +28010591: Varios edificios. Hay rampas para acceder al comedor y al edificio principal, el cual tiene ascensor. Los aseos adaptados están en el gimnasio (edificio del centro). Hay aseos en el patio.
 * +28001678: Centro de 30 años pero adaptado. Tuvieron una alumna en silla de ruedas sin problemas.
 * +28003420: Hay ascensor, rampas antideslizantes, doble barandilla, baño adaptado y una plaza de aparcamiento para minusvalía
 * +28002099: Hay rampas de acceso y ascensor para subir a la primera planta del edificio principal. Hay servicio para minusválidos.
@@ -275,11 +275,11 @@ p28059292, p28038124
 * p28005167: Adaptado para el alumnado. El baño de profesores no esta adaptado (el de alumnos si).
 * p28023005: 3 edificios con acceso sin barreras: el A (E.I. 04 y 05, 1º, 2º, 3º y 4º de primaria) cuenta con ascensor, el B (Infantil 0-3 años) no tiene ascensor pero es accesible, el C (5º y 6º de primaria) es una segunda planta sin ascensor
 * p28018903: Hay ascensor y el acceso se podría realizar a través de la entrada de vehículos
-* p28021461: Acceso al centro por rampa desde el patio y ascensor en el interior
+* -28021461: Acceso al centro por rampa desde el patio y ascensor en el interior. Entrada principal y secundaria solo accesible por escaleras. La 3º planta es solo accesible por escaleras
 * p28020341: Centro adaptado, pero dependiendo la especialidad pueden existir barreras arquitectónicas en algunos laboratorios o talleres
 * p28024307: No hay ascensor. Solo sería accesible la planta baja.
 * p28025129: Varios edificios. Algunos accesibles y otros no
-* p28005714: Edificio antiguo remodelado hace 20 años. Hay rampa de acceso y un baño adaptado en la 2 planta. Hay dudas sobre si todas las zonas y puertas sean suficientemente amplias
+* p28005714: Edificio antiguo remodelado hace 20 años. Hay rampa de acceso, ascensor y un baño adaptado en la 2 planta. Hay dudas sobre si todas las zonas y puertas sean suficientemente amplias
 * p28005741: Hay ascensor que llega a todas las plantas. No hay barreras arquitectónicas que impidan el desplazamiento en silla de ruedas
 * p28003316: Hay ascensor. El centro asegura estar preparado.
 * p28024034: Baños adaptados. Dependiendo de la especialidad se podrían adaptar los espacios funcionales
@@ -317,7 +317,7 @@ p28059292, p28038124
 * p28035494: con rampa de acceso al edificio principal y ascensor, pero sin baños adaptados y hay zonas no accesibles
 * p28010746: varios edificios con rampa de acceso. 2 con ascensor y 1 con baño adaptado con puerta corredera y barandilla en planta baja. No hay ascensor en el edificio principal donde esta secretaría y se hace el claustro.
 * p28700489: Edificio de los 80 sin reformar con rampa de acceso y ascensor y baños no adaptado. Fue anteriormente un colegio de educación especial.
-* p28050343: edificio antiguo con rampas de acceso, ascensor y algún tramo de escaleras insalvable
+* p28050343: edificio antiguo que cumple el mínimo de la la normativa DB-SUA. Entrada accesible por el patio, hay un único ascensor accesible, y asesos parcialmente accesibles en planta sótano, baja, 1º y 2º. La 3º planta tiene zonas solo accesibles por escaleras.
 * p28064007: ascensor pequeño que se estropea, centro masificado, muchos cambios de aula, clases con paneles interactivos quizá incómodos desde silla de ruedas.
 * p28038379: rampa de acceso que no cumple normativa (se necesita ayuda para subirla), 2 ascensores para profesores, 1 para alumnos y hay un baño adaptado en planta baja.
 * p28064123: planta baja única con rampas
@@ -330,6 +330,7 @@ p28059292, p28038124
 * p28073941: ascensor (funcionamiento irregular) y baños adaptados pero no rampa de acceso
 * p28039736: 3 edificios con rampa de acceso pero solo uno de ellos tiene ascensor y solo hay un baño de maestros adaptado
 * p28010916: con ascensor
+* p28025971: acceso accesible a entrada principal, comedor (de dos niveles) gimanasio y patio. Aseo parcialmente accesible el planta baja pero que nocumple normativa DB-SUA (puerta, espejo, secamanos e inodoro no cumplen). Hay ascensor. Entrada por la Calle Alejandro Rodríguez no es accesible
 * p28039131: baño adaptado en planta baja
 * p28060361: 2 plantas con rampa de acceso, ascensor fuera de servicio y baño adaptado, patios de arena con desniveles.
 * p28058676: rampa de acceso, ascensor pero sin baño adaptados.
@@ -460,7 +461,7 @@ p28059292, p28038124
 * p28078031: adaptado salvo laboratorios que tienen tarima
 * p28044562: sede con rampa de acceso y ascensor, pero es itinerante a distintos centros en 2 localidades con distinto nivel de accesibilidad.
 * p28042826: Rampa de acceso del parking al edificio principal. Hay ascensor. Escaleras del edificio principal al gimnasio. Los alumnos con silla de ruedas solo tienen problemas con el gimnasio y las pistas.
-* p28010552: 3 plantas con ascensor y rampas
+* +28010552: 3 plantas con ascensor y rampas de acceso y baño accesible en planta semisotano (cumple con la normativa DB-SUA) y planta baja.
 * p28044124: Edificio de 1983 de planta baja única. Desde el aula al patio se accede por escalón. No hay baños adaptados.
 * p28043041: 2 plantas con rampa de acceso, sin ascensor ni baño adaptado. Parada de bus lejana y en pendiente.
 * p28701172: 2 plantas sin ascensor. Solo adaptado acceso y planta baja.
@@ -933,7 +934,7 @@ p28059292, p28038124
 * -28060312: sin rampa ni baños adaptados y con un ascensor que se avería frecuentemente por inundaciones de agua
 * -28023923: sin ascensor
 * -28044392: acceso principal con escalones, y hay baño adaptado
-* -28006071: ni rampas ni baño de profesores adaptado
+* -28006071: ni rampas ni baño de profesores adaptado, pero hay rampa a planta baja y desde el patio.
 * -28004059: accesibilidad pensada para alumnos, no para profesores ya que hay varias aulas en el patio y varios edificios sin conexión adaptada
 * -28042632: varias plantas solo accesibles por escaleras
 * -28070111: rampa de acceso y un baño adaptado. Pero no hay acceso adaptado para las aulas ni para la zona de aseo de las aulas.
